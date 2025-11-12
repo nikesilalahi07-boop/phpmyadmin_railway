@@ -1,0 +1,6 @@
+{
+  "name": "railway/phpmyadmin",
+  "description": "phpMyAdmin for Railway deployment",
+  "require": {
+    "php":">=8.0"}
+}
